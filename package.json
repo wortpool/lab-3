@@ -1,0 +1,26 @@
+{
+  "name": "unidone-lab-3",
+  "version": "1.0.0",
+  "description": "UniDone frontend MVP for Vite build automation laboratory work.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "vite",
+    "eslint",
+    "frontend",
+    "laboratory-work"
+  ],
+  "author": "Ihor Savula",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0",
+    "prettier": "^3.3.3",
+    "vite": "^5.4.11"
+  }
+}
